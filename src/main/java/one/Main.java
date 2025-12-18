@@ -69,6 +69,8 @@ public class Main {
         System.out.println("B001 валиден: " + CourseUtils.validateCourseId("B001")); // true
         System.out.println("b001 валиден: " + CourseUtils.validateCourseId("b001")); // fals
 
+        System.out.println("=== Конец работы ===");
+
 
 
 
