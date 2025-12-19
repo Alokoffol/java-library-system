@@ -1,9 +1,8 @@
-package one;
-
 public class Main {
     public static void main(String[] args) {
 
-        /*System.out.println("===Система управления библиотекой===");
+        System.out.println("Добро пожаловать в библиотеку!");
+        System.out.println("===Система управления библиотекой===");
 
         Library library = new Library(10);
 
@@ -48,9 +47,11 @@ public class Main {
         }
 
         System.out.println("\n=== Статистика ===");
-        System.out.println("Всего библиотек создано: " + Library.getTotalLibraries());*/
+        System.out.println("Всего библиотек создано: " + Library.getTotalLibraries());
 
-        CoursePlatform platform = new CoursePlatform(5);
+
+
+        /*CoursePlatform platform = new CoursePlatform(5);
 
         platform.addCourse(new ProgrammingCourse("P001", "Java для начинающих", 499.99, "Java", "Начальный"));
         platform.addCourse(new ProgrammingCourse("P002", "Продвинутый Python", 799.50, "Python", "Продвинутый"));
@@ -69,7 +70,7 @@ public class Main {
         System.out.println("B001 валиден: " + CourseUtils.validateCourseId("B001")); // true
         System.out.println("b001 валиден: " + CourseUtils.validateCourseId("b001")); // fals
 
-        System.out.println("=== Конец работы ===");
+        System.out.println("=== Конец работы ===");*/
 
 
 

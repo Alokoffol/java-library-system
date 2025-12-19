@@ -50,5 +50,13 @@ public class Library {
         }
     }
 
+    public int countAvailableItems() {
+        int count = 0;
+        for (int i = 0; i < itemCount; i++) {
+            if (items[i].isAvailable()) count++;
+        }
+        return count;
+    }
+
 
 }
